@@ -10,12 +10,12 @@ The main reason is that Scala 2.9 supports PortableContinuations, which is actua
 
 Other advantages of Scala are:
 
-    It compiles to Java bytecode, which means:
-        Its fast (competitive with C, Haskell, and other compiled languages)
-        It already has a large set of libraries
-        It can run on almost any operating system 
-    Its concise, comparable to Ruby, much better than Java
-    It supports functional programming constructs like closures 
+- It compiles to Java bytecode, which means:
+  - Its fast (competitive with C, Haskell, and other compiled languages)
+  - It already has a large set of libraries
+  - It can run on almost any operating system 
+- Its concise, comparable to Ruby, much better than Java
+- It supports functional programming constructs like closures 
 
 ## Did you know that there are other projects called "Swarm"?
 
