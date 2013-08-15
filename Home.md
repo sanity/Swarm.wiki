@@ -1,5 +1,5 @@
 Welcome to the Swarm wiki!
 
-[FAQ](FAQ)
+[[FAQ|FAQ]]
 
-[Getting Started](Getting Started)
+[[Getting Started|Getting Started]]
